@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+
+{% block body %}
+{% if saved %}
+<p class="notice">Saved. Restart the extender to apply the change.</p>
+{% endif %}
+{% for key, label in networks.items() %}
+{% set network = settings[key] %}
+<section>
+    <h2>{{ label }}</h2>
+    <dl>
+        <dt>Network name</dt><dd>{{ network.ssid }}</dd>
+        <dt>Password</dt><dd>{{ '•' * network.password|length }}</dd>
+    </dl>
+    <a class="button" href="{{ url_for('edit', which=key) }}">Change</a>
+</section>
+{% endfor %}
+{% endblock %}

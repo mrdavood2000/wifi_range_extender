@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+
+{% block title %}Change {{ which }} – Wi-Fi Extender{% endblock %}
+
+{% block body %}
+<section>
+    <h2>{{ title }}</h2>
+    {% if problems %}
+    <ul class="problems">
+        {% for problem in problems %}<li>{{ problem }}</li>{% endfor %}
+    </ul>
+    {% endif %}
+    <form method="post">
+        <label for="ssid">Network name</label>
+        <input type="text" id="ssid" name="ssid" value="{{ network.ssid }}" maxlength="32" required>
+        <label for="password">Password</label>
+        <input type="text" id="password" name="password" value="{{ network.password }}" minlength="8" maxlength="63" required autocomplete="off">
+        <div class="actions">
+            <button type="submit">Save</button>
+            <a href="{{ url_for('index') }}">Cancel</a>
+        </div>
+    </form>
+</section>
+{% endblock %}
