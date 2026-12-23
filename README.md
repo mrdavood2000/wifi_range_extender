@@ -1,6 +1,6 @@
 # Wi-Fi Range Extender (Raspberry Pi)
 
-This was my B.Sc. capstone project in Electrical Engineering at K. N. Toosi University of Technology (2022). It was graded 20/20, and my supervisor was Dr. Mohammad Yousef Darmani.
+This was my B.Sc. project in Electrical Engineering at K. N. Toosi University of Technology (2022). It was graded 20/20, and my supervisor was Dr. Mohammad Yousef Darmani.
 
 A Raspberry Pi joins an existing Wi-Fi network through a USB dongle and re-broadcasts it as its own hotspot. A small web panel lets you change both networks from a phone, with no terminal needed.
 
